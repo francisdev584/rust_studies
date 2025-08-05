@@ -1,21 +1,23 @@
-use crate::pig_latin::convert_to_pig_latin;
-
+mod departamento_pessoas;
+// mod pig_latin;
 // mod media_mediana_moda;
-mod pig_latin;
+
+
+
 fn main() {
-
+    departamento_pessoas::run();
     // ### PIG LATIN CONVERTER ###
-    let palavra = String::from("time");
-    println!("{} em pig-latin eh {}", palavra, convert_to_pig_latin(&palavra));
+    // let palavra = String::from("time");
+    // println!("{} em pig-latin eh {}", palavra, pig_latin::convert_to_pig_latin(&palavra));
 
-    let palavra = String::from("amor");
-    println!("{} em pig-latin eh {}", palavra, convert_to_pig_latin(&palavra));
+    // let palavra = String::from("amor");
+    // println!("{} em pig-latin eh {}", palavra, pig_latin::convert_to_pig_latin(&palavra));
 
-    let palavra = String::from("apple");
-    println!("{} em pig-latin eh {}", palavra, convert_to_pig_latin(&palavra));
+    // let palavra = String::from("apple");
+    // println!("{} em pig-latin eh {}", palavra, pig_latin::convert_to_pig_latin(&palavra));
 
-    let palavra = String::from("twitter");
-    println!("{} em pig-latin eh {}", palavra, convert_to_pig_latin(&palavra));
+    // let palavra = String::from("twitter");
+    // println!("{} em pig-latin eh {}", palavra, pig_latin::convert_to_pig_latin(&palavra));
 
     // ### MEDIA MEDIANA E MODA ###
     // let numeros = vec![0, 1, 2, 2, 3, 4];
